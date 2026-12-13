@@ -1,0 +1,9 @@
+{
+  "name": "saascity",
+  "description": "Zero-dependency D library for SaaS pre-launch technical SEO readiness audits and AI-crawler robots.txt verification (https://saascity.io).",
+  "authors": ["SaaSCity <outreach@saascity.io>"],
+  "homepage": "https://saascity.io",
+  "license": "MIT",
+  "copyright": "Copyright © 2026 SaaSCity",
+  "targetType": "library"
+}
